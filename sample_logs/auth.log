@@ -1,0 +1,8 @@
+Nov 30 09:00:01 lab-host sshd[1001]: Failed password for invalid user oracle from 198.51.100.24 port 41001 ssh2
+Nov 30 09:00:04 lab-host sshd[1002]: Failed password for root from 198.51.100.24 port 41002 ssh2
+Nov 30 09:00:07 lab-host sshd[1003]: Failed password for root from 198.51.100.24 port 41003 ssh2
+Nov 30 09:00:10 lab-host sshd[1004]: Failed password for admin from 198.51.100.24 port 41004 ssh2
+Nov 30 09:00:13 lab-host sshd[1005]: Failed password for admin from 198.51.100.24 port 41005 ssh2
+Nov 30 09:01:02 lab-host sshd[1010]: Accepted publickey for analyst from 203.0.113.7 port 42222 ssh2
+Nov 30 09:02:11 lab-host sshd[1011]: Failed password for student from 203.0.113.9 port 41111 ssh2
+Nov 30 09:03:18 lab-host sshd[1012]: Accepted password for student from 203.0.113.9 port 41112 ssh2
